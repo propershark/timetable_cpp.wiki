@@ -1,4 +1,4 @@
-All instances of ``timestamp`` are expected to be in the format ``YYYYMMDD hh:mm:dd``. For example, January 1st, 2017 at 7:30 AM would be written as ``20170101 07:30:00``. Most `strftime` implementations will support this format with the format string `%Y%m%d %I:%M:%S`.
+All instances of ``timestamp`` are expected to be in the format ``YYYYMMDD hh:mm:dd``. For example, January 1st, 2017 at 7:30 AM would be written as ``20170101 07:30:00``. Most `strftime` implementations will support this format with the format string ``%Y%m%d %I:%M:%S``.
 
 ``timetable.next_visit(station, route, timestamp) -> (ETA, ETD)``
   | *rpc*
